@@ -2,7 +2,7 @@
 *{margin: 0;padding: 0;}
 ul{list-style: none;}
 img{vertical-align: top; border: 0;}
-a{text-decoration: 0; color: black;}
+a{text-decoration: none; color: black;}
 
 @font-face {
     font-family: 'Sweet';
@@ -31,9 +31,6 @@ header .topline{
     line-height: 40px;
     /* z-index: 100; */
 }
-/* header .topline .top .mayfage{
-    display: flex;
-} */
 header .topline .mayfage .top{
     display: flex;
 }
@@ -176,7 +173,7 @@ section .quick-menu{
     padding: 15px;
     box-sizing: border-box;
     position: fixed;
-    right: 60px; top: 620px;
+    right: 60px; bottom: 20px;
     z-index: 30;
     color: #383838;
 }
@@ -209,34 +206,23 @@ section .quick-menu>li:hover{
 
 
 /* banner area */
-.clearFix::after{
-    content: "";
-    display: block;
-    clear: both;
-}
-/* section .sec1{
-    
-} */
 section .sec1 .mainbanner{
     width: 100%; height: 700px;
     overflow: hidden;
 }
-section .sec1 .mainbanner .mainbanner-deta{width: 500%;
+section .sec1 .mainbanner .mainbanner-deta{
+    width: 500%;
     height: 700px;
     margin-left: 0%;
+    position: relative;
 }
-/* section .sec1 .mainbanner>ul{width: 500%;} */
 section .sec1 .mainbanner>ul>li{
-    float: left;
     width: 20%; height: 700px;
-    /* position: absolute;
-    left: 0; top: 0; */
+    position: absolute;
+    left: 0; top: 0;
     background-repeat: no-repeat;
     background-size: 100%;
     background-position: center;
-    /* display: none; */
-    /* z-index: 5; */
-    /* transition: all 0.5s; */
 }
 section .sec1 .mainbanner .mainbanner-deta .bg1{
     background-image: url(images/banner1.jpeg);
@@ -271,21 +257,6 @@ section .sec1 .slide-btn>ul>li{
     cursor: pointer;
     z-index: 60;
 }
-/* section .sec1 .slide-btn>ul>li:nth-child(3){
-    background-color: #000000;
-} */
-
-
-/* section .sec1 .slide-btn>ul>li::after{
-    content: "";
-    display: block;
-    width: 38px; height: 8px;
-    background-color: #00000030;
-    z-index: 50;
-} */
-/* section .sec1 .slide-btn>ul>li:first-child{
-    background-color: seagreen;
-} */
 
 
 
